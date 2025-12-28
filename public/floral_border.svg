@@ -1,0 +1,113 @@
+<svg viewBox="0 0 599.06 336.97" xmlns="http://www.w3.org/2000/svg">
+  
+  <!-- Subtle outer border -->
+  <rect x="15" y="15" width="569.06" height="306.97" fill="none" stroke="#ff6b9d" stroke-width="1.5" opacity="0.4" />
+  
+  <!-- Decorative corner flourishes - Top Left -->
+  <g transform="translate(15, 15)" opacity="0.6">
+    <!-- Main petal design -->
+    <path d="M 0,0 Q -8,-8 -12,-4 Q -8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q -8,8 -4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,-8 12,-4 Q 8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,8 4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <circle cx="0" cy="0" r="2.5" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Top Right -->
+  <g transform="translate(584.06, 15) scale(-1, 1)" opacity="0.6">
+    <path d="M 0,0 Q -8,-8 -12,-4 Q -8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q -8,8 -4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,-8 12,-4 Q 8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,8 4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <circle cx="0" cy="0" r="2.5" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Bottom Left -->
+  <g transform="translate(15, 321.97) scale(1, -1)" opacity="0.6">
+    <path d="M 0,0 Q -8,-8 -12,-4 Q -8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q -8,8 -4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,-8 12,-4 Q 8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,8 4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <circle cx="0" cy="0" r="2.5" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Bottom Right -->
+  <g transform="translate(584.06, 321.97) scale(-1, -1)" opacity="0.6">
+    <path d="M 0,0 Q -8,-8 -12,-4 Q -8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q -8,8 -4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,-8 12,-4 Q 8,0 0,0" fill="#ff6b9d" />
+    <path d="M 0,0 Q 8,8 4,12 Q 0,8 0,0" fill="#ff6b9d" />
+    <circle cx="0" cy="0" r="2.5" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Delicate side accents - Top -->
+  <g opacity="0.5">
+    <circle cx="150" cy="15" r="1.5" fill="#ff6b9d" />
+    <circle cx="155" cy="18" r="1" fill="#ff6b9d" />
+    <circle cx="145" cy="18" r="1" fill="#ff6b9d" />
+    
+    <circle cx="299.5" cy="15" r="1.5" fill="#ff6b9d" />
+    <circle cx="304.5" cy="18" r="1" fill="#ff6b9d" />
+    <circle cx="294.5" cy="18" r="1" fill="#ff6b9d" />
+    
+    <circle cx="449" cy="15" r="1.5" fill="#ff6b9d" />
+    <circle cx="454" cy="18" r="1" fill="#ff6b9d" />
+    <circle cx="444" cy="18" r="1" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Bottom -->
+  <g opacity="0.5">
+    <circle cx="150" cy="321.97" r="1.5" fill="#ff6b9d" />
+    <circle cx="155" cy="318.97" r="1" fill="#ff6b9d" />
+    <circle cx="145" cy="318.97" r="1" fill="#ff6b9d" />
+    
+    <circle cx="299.5" cy="321.97" r="1.5" fill="#ff6b9d" />
+    <circle cx="304.5" cy="318.97" r="1" fill="#ff6b9d" />
+    <circle cx="294.5" cy="318.97" r="1" fill="#ff6b9d" />
+    
+    <circle cx="449" cy="321.97" r="1.5" fill="#ff6b9d" />
+    <circle cx="454" cy="318.97" r="1" fill="#ff6b9d" />
+    <circle cx="444" cy="318.97" r="1" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Left side -->
+  <g opacity="0.5">
+    <circle cx="15" cy="100" r="1.5" fill="#ff6b9d" />
+    <circle cx="18" cy="105" r="1" fill="#ff6b9d" />
+    <circle cx="18" cy="95" r="1" fill="#ff6b9d" />
+    
+    <circle cx="15" cy="168.5" r="1.5" fill="#ff6b9d" />
+    <circle cx="18" cy="173.5" r="1" fill="#ff6b9d" />
+    <circle cx="18" cy="163.5" r="1" fill="#ff6b9d" />
+    
+    <circle cx="15" cy="237" r="1.5" fill="#ff6b9d" />
+    <circle cx="18" cy="242" r="1" fill="#ff6b9d" />
+    <circle cx="18" cy="232" r="1" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Right side -->
+  <g opacity="0.5">
+    <circle cx="584.06" cy="100" r="1.5" fill="#ff6b9d" />
+    <circle cx="581.06" cy="105" r="1" fill="#ff6b9d" />
+    <circle cx="581.06" cy="95" r="1" fill="#ff6b9d" />
+    
+    <circle cx="584.06" cy="168.5" r="1.5" fill="#ff6b9d" />
+    <circle cx="581.06" cy="173.5" r="1" fill="#ff6b9d" />
+    <circle cx="581.06" cy="163.5" r="1" fill="#ff6b9d" />
+    
+    <circle cx="584.06" cy="237" r="1.5" fill="#ff6b9d" />
+    <circle cx="581.06" cy="242" r="1" fill="#ff6b9d" />
+    <circle cx="581.06" cy="232" r="1" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Delicate heart accent at top center -->
+  <g transform="translate(299.5, 10)" opacity="0.5">
+    <path d="M 0,3 Q -3,0 -5,0 Q -7,0 -7,2 Q -7,4 0,7 Q 7,4 7,2 Q 7,0 5,0 Q 3,0 0,3 Z" fill="#ff6b9d" />
+  </g>
+  
+  <!-- Delicate heart accent at bottom center -->
+  <g transform="translate(299.5, 326.97) scale(1, -1)" opacity="0.5">
+    <path d="M 0,3 Q -3,0 -5,0 Q -7,0 -7,2 Q -7,4 0,7 Q 7,4 7,2 Q 7,0 5,0 Q 3,0 0,3 Z" fill="#ff6b9d" />
+  </g>
+  
+</svg>
